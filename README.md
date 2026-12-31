@@ -1,21 +1,20 @@
 # myGUIDE
 
-Guia de reparo de PC com IA: diagnóstico, cuidar e conserto guiado.
-PC repair guide with AI: diagnosis, care and guided repair.
+[![Leia em português](https://img.shields.io/badge/Leia%20em-portugu%C3%AAs-green)](README.pt-BR.md)
 
-Português padrão, troca PT | EN visível, botão grande de entrada, sem cadastro.
-Aviso de segurança: nunca abra a máquina nem mexa em parte elétrica. Se houver cheiro de queimado, faísca, líquido ou bateria inchada, desligue da tomada se for seguro e procure técnico.
+PC care with AI: diagnosis, care, guided repair and safe cleanup. Static site, no signup.
 
-## Pedaços
-1. Apresentação (este documento)
-2. Tela inicial com botão grande
-3. Visual
-4. Diagnóstico por sintomas, cuidar e conserto passo a passo, um toque por vez
-5. Prova local e ajuda
+**Site:** https://gazzire.github.io/myGUIDE/
 
-Site estático para páginas do GitHub.
+## Clean your computer with Claude
+1. Press the button and allow the Claude desktop app to open.
+2. Press Enter. Claude only looks first and shows a numbered list.
+3. Pick the numbers. Nothing is deleted without your yes.
 
-## Limpeza com o Claude
-Botão que abre o Claude com o pedido escrito (se não abrir, copia): primeiro só olha, apaga só com o seu sim.
+If the app does not open, use "Copy the request" and paste it into Claude.
 
-Teste: `node --test`
+## Safety
+Never open the machine or touch electrical parts. Burning smell, sparks, liquid or swollen battery: unplug it if safe and call a technician. Deleted files do not come back.
+
+## Test
+`node --test`
