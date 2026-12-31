@@ -16,6 +16,6 @@ Aviso de segurança: nunca abra a máquina nem mexa em parte elétrica. Se houve
 Site estático para páginas do GitHub.
 
 ## Limpeza com o Claude
-Botão que copia um pedido pronto: primeiro só olha, apaga só com o seu sim.
+Botão que abre o Claude com o pedido escrito (se não abrir, copia): primeiro só olha, apaga só com o seu sim.
 
 Teste: `node --test`
