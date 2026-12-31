@@ -14,3 +14,8 @@ Aviso de segurança: nunca abra a máquina nem mexa em parte elétrica. Se houve
 5. Prova local e ajuda
 
 Site estático para páginas do GitHub.
+
+## Limpeza com o Claude
+Botão que copia um pedido pronto: primeiro só olha, apaga só com o seu sim.
+
+Teste: `node --test`

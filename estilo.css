@@ -8,3 +8,5 @@ h1{font-size:clamp(34px,7vw,64px);line-height:1.05}
 article,#app{background:#16213a;border-radius:18px;padding:20px}
 #opcoes{display:grid;gap:12px}#opcoes button,#proximo{padding:18px;font-size:19px;border-radius:14px;border:1px solid #3b4c73;background:#1d2c4d;color:#fff;cursor:pointer;text-align:left}
 .aviso{background:#4a1f1f;padding:16px;border-radius:14px}
+#limpeza{margin-bottom:24px}#limpeza summary{cursor:pointer;color:#ffd166}
+#pedido{width:100%;margin-top:12px;padding:14px;font:inherit;background:#16213a;color:#f5f7fa;border:1px solid #3b4c73;border-radius:14px}
