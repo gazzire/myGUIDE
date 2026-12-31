@@ -4,7 +4,11 @@
 
 PC care with AI: diagnosis, care, guided repair and safe cleanup. Static site, no signup.
 
-**Site:** https://gazzire.github.io/myGUIDE/
+<p align="center">
+  <a href="https://gazzire.github.io/myGUIDE/">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20OPEN%20myGUIDE-ffd166?style=for-the-badge" alt="Open myGUIDE" height="70">
+  </a>
+</p>
 
 ## Clean your computer with Claude
 1. Press the button and allow the Claude desktop app to open.
