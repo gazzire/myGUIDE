@@ -1,9 +1,10 @@
-// Botão de limpeza: copia um pedido pronto. Quem executa é o Claude da própria pessoa.
+// Botão de limpeza: abre o Claude da pessoa com o pedido já escrito. Ela só aperta Enter.
 (() => {
 const manutencao = {
  pt: {
-  botao: "Copiar pedido de limpeza",
-  como: "Abra o Claude no seu computador (aba Code), cole o pedido e envie. Primeiro ele só olha. Nada é apagado sem o seu sim.",
+  botao: "Limpar meu computador com o Claude",
+  copiar: "Não abriu? Copiar o pedido",
+  como: "Aperte o botão, aceite abrir o Claude e aperte Enter. Primeiro ele só olha. Nada é apagado sem o seu sim. Precisa do aplicativo do Claude no computador.",
   copiado: "Copiado. Agora cole no seu Claude.",
   falhou: "Não consegui copiar. O texto abaixo já está marcado: aperte Ctrl+C.",
   ver: "Ler o pedido antes",
@@ -28,8 +29,9 @@ Não faça consertos no sistema, na internet ou no registro, e não desinstale p
 No fim, diga quanto foi liberado e quanto ficou livre.`
  },
  en: {
-  botao: "Copy cleanup request",
-  como: "Open Claude on your computer (Code tab), paste the request and send it. It only looks first. Nothing is deleted without your yes.",
+  botao: "Clean my computer with Claude",
+  copiar: "Did not open? Copy the request",
+  como: "Press the button, allow Claude to open and press Enter. It only looks first. Nothing is deleted without your yes. Needs the Claude desktop app.",
   copiado: "Copied. Now paste it into your Claude.",
   falhou: "Could not copy. The text below is selected: press Ctrl+C.",
   ver: "Read the request first",
@@ -61,13 +63,18 @@ function traduzir(l) {
  atual = l;
  el("limpar").textContent = manutencao[l].botao;
  el("como").textContent = manutencao[l].como;
+ el("copiar").textContent = manutencao[l].copiar;
  el("ver").textContent = manutencao[l].ver;
  el("pedido").value = manutencao[l].pedido;
  el("aviso-copia").textContent = "";
 }
 el("pt").addEventListener("click", () => traduzir("pt"));
 el("en").addEventListener("click", () => traduzir("en"));
-el("limpar").addEventListener("click", async () => {
+el("limpar").addEventListener("click", () => {
+ // O Claude não envia sozinho: o pedido aparece escrito e a pessoa confirma com Enter.
+ location.href = "claude://code/new?q=" + encodeURIComponent(manutencao[atual].pedido);
+});
+el("copiar").addEventListener("click", async () => {
  try {
   await navigator.clipboard.writeText(manutencao[atual].pedido);
   el("aviso-copia").textContent = manutencao[atual].copiado;

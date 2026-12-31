@@ -16,16 +16,17 @@ function abrir() {
  return { el, location, copiado };
 }
 
-test("o botão copia um pedido que primeiro só olha", async () => {
+test("o botão abre o Claude com o pedido escrito", async () => {
  const p = abrir();
  await p.el("limpar").clicar();
- assert.match(p.copiado[0], /ETAPA 1: só olhe/);
- assert.match(p.copiado[0], /espere o meu sim/);
+ const [endereco, q] = p.location.href.split("?q=");
+ assert.equal(endereco, "claude://code/new");
+ assert.match(decodeURIComponent(q), /ETAPA 1: só olhe/);
 });
 
-test("em inglês copia o pedido em inglês", async () => {
+test("se não abrir, dá para copiar o pedido em inglês", async () => {
  const p = abrir();
  await p.el("en").clicar();
- await p.el("limpar").clicar();
+ await p.el("copiar").clicar();
  assert.match(p.copiado[0], /STEP 1: only look/);
 });

@@ -10,3 +10,4 @@ article,#app{background:#16213a;border-radius:18px;padding:20px}
 .aviso{background:#4a1f1f;padding:16px;border-radius:14px}
 #limpeza{margin-bottom:24px}#limpeza summary{cursor:pointer;color:#ffd166}
 #pedido{width:100%;margin-top:12px;padding:14px;font:inherit;background:#16213a;color:#f5f7fa;border:1px solid #3b4c73;border-radius:14px}
+#copiar{background:none;border:0;padding:0;margin-bottom:12px;color:#ffd166;font:inherit;text-decoration:underline;cursor:pointer}
