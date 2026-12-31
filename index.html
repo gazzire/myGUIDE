@@ -21,6 +21,15 @@
     <p id="passo" role="status"></p>
     <button id="proximo" type="button" hidden>Feito, próximo passo</button>
   </section>
+  <section id="limpeza">
+    <button id="limpar" class="grande" type="button"></button>
+    <p id="como"></p>
+    <p id="aviso-copia" role="status"></p>
+    <details id="detalhes">
+      <summary id="ver"></summary>
+      <textarea id="pedido" rows="18" readonly aria-labelledby="ver"></textarea>
+    </details>
+  </section>
   <section class="cartoes">
     <article><h2>Diagnóstico</h2><p>Escolha o sintoma e receba a causa provável.</p></article>
     <article><h2>Cuidar</h2><p>Limpeza de arquivos, atualizações e espaço livre.</p></article>
@@ -29,5 +38,6 @@
   <p class="aviso">Segurança: nunca abra a máquina nem mexa em parte elétrica. Cheiro de queimado, faísca, líquido ou bateria inchada: pare e procure técnico.</p>
 </main>
 <script src="aplicativo.js"></script>
+<script src="manutencao.js"></script>
 </body>
 </html>
