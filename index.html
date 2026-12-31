@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>myGUIDE | Reparo de PC com IA</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+  <strong>myGUIDE</strong>
+  <nav aria-label="Idioma"><button id="pt" type="button">PT</button> | <button id="en" type="button">EN</button></nav>
+</header>
+<main>
+  <h1 id="titulo">Seu PC com problema? Vamos cuidar dele.</h1>
+  <p id="sub">Diagnóstico, cuidar e conserto guiado, um toque por vez. Sem cadastro.</p>
+  <button id="entrar" class="grande" type="button">Começar o diagnóstico</button>
+  <section id="app" hidden>
+    <h2 id="pergunta"></h2>
+    <div id="opcoes"></div>
+    <p id="passo" role="status"></p>
+    <button id="proximo" type="button" hidden>Feito, próximo passo</button>
+  </section>
+  <section class="cartoes">
+    <article><h2>Diagnóstico</h2><p>Escolha o sintoma e receba a causa provável.</p></article>
+    <article><h2>Cuidar</h2><p>Limpeza de arquivos, atualizações e espaço livre.</p></article>
+    <article><h2>Conserto guiado</h2><p>Passo a passo seguro, sem abrir a máquina.</p></article>
+  </section>
+  <p class="aviso">Segurança: nunca abra a máquina nem mexa em parte elétrica. Cheiro de queimado, faísca, líquido ou bateria inchada: pare e procure técnico.</p>
+</main>
+<script src="aplicativo.js"></script>
+</body>
+</html>
