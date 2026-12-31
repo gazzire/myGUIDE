@@ -6,7 +6,7 @@ Cuidado do PC com IA: diagnóstico, cuidar, conserto guiado e limpeza segura. Si
 
 <p align="center">
   <a href="https://gazzire.github.io/myGUIDE/">
-    <img src="https://img.shields.io/badge/%E2%96%B6%20ENTRAR%20NO%20myGUIDE-ffd166?style=for-the-badge" alt="Entrar no myGUIDE" height="70">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20ENTRAR%20NO%20myGUIDE-ffd166?style=for-the-badge" alt="Entrar no myGUIDE" width="420">
   </a>
 </p>
 
