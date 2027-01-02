@@ -1,3 +1,5 @@
+![myGUIDE](capa-myguide-animado.gif)
+
 # myGUIDE
 
 [![Leia em português](https://img.shields.io/badge/Leia%20em-portugu%C3%AAs-green)](README.pt-BR.md)
