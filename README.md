@@ -1,4 +1,4 @@
-![myGUIDE](capa-myguide-animado.gif)
+![myGUIDE](capa-myguide-grande.gif)
 
 # myGUIDE
 
